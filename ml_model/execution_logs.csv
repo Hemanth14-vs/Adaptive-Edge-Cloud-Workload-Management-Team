@@ -1,0 +1,12 @@
+Timestamp,Workload_Type,Predicted_Location,Final_Location,Confidence,Execution_Time_ms,Execution_Status,Task_Result
+2026-11-23 23:58:03,video,Device/Edge,Device/Edge,0.5027,41.184,Completed,c3548055d3827508
+2026-11-24 00:09:57,sensor,Cloud,Cloud,0.5048,20.71,Completed,484ed7f2281e1857
+2026-11-24 00:11:25,AI,Cloud,Cloud,0.5013,102.312,Completed,da1ee03318d93f83
+2026-11-24 00:11:56,Image,Device/Edge,Cloud,0.5047,61.288,Completed,e8d67d100f161a18
+2026-11-24 00:12:19,Analytics,Cloud,Cloud,0.5013,73.516,Completed,b4e83ad7ac9c4250
+2026-11-24 12:14:54,video,Device/Edge,Cloud,0.5047,76.289,Completed,39662db8b0111a41
+2026-11-25 10:27:55,video,Device/Edge,Cloud,0.5047,77.418,Completed,39662db8b0111a41
+2026-11-26 09:18:55,image,Device/Edge,Cloud,0.5047,75.181,Completed,39662db8b0111a41
+2026-11-26 09:21:47,image,Device/Edge,Device/Edge,0.5047,73.38,Completed,9652495d19e12140
+2026-11-26 09:24:36,image,Device/Edge,Cloud,0.5047,74.563,Completed,39662db8b0111a41
+2026-11-26 09:26:03,image,Cloud,Rejected / Queued,0.5013,0,Queued - No available destination,Not executed

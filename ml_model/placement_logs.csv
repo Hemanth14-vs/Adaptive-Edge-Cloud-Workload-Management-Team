@@ -1,0 +1,13 @@
+Timestamp,Workload_Type,CPU_Usage(%),Memory_Usage(MB),Network_Latency(ms),Jitter(ms),Temperature,Humidity,Predicted_Location,Confidence,Device_Edge_Probability,Cloud_Probability,Final_Location,Decision_Reason
+2026-11-23 23:55:02,video,45.0,2000.0,20.0,5.0,25.0,50.0,Device/Edge,0.5027,0.5027,0.4973,Device/Edge,ML prediction accepted
+2026-11-23 23:58:03,video,45.0,2000.0,20.0,5.0,25.0,50.0,Device/Edge,0.5027,0.5027,0.4973,Device/Edge,ML prediction accepted
+2026-11-24 00:09:57,sensor,15.0,500.0,8.0,2.0,24.0,45.0,Cloud,0.5048,0.4952,0.5048,Cloud,ML prediction accepted
+2026-11-24 00:11:24,AI,85.0,12000.0,80.0,15.0,35.0,60.0,Cloud,0.5013,0.4987,0.5013,Cloud,ML prediction accepted
+2026-11-24 00:11:56,Image,65.0,6000.0,45.0,10.0,29.0,55.0,Device/Edge,0.5047,0.5047,0.4953,Cloud,Fallback applied: Device/Edge resource limit exceeded
+2026-11-24 00:12:19,Analytics,75.0,8000.0,60.0,12.0,32.0,58.0,Cloud,0.5013,0.4987,0.5013,Cloud,ML prediction accepted
+2026-11-24 12:14:54,video,50.0,5000.0,34.0,2.0,45.0,9.0,Device/Edge,0.5047,0.5047,0.4953,Cloud,Fallback applied: Device/Edge resource limit exceeded
+2026-11-25 10:27:55,video,50.0,5000.0,67.0,80.0,32.0,45.0,Device/Edge,0.5047,0.5047,0.4953,Cloud,Fallback applied: Device/Edge resource limit exceeded
+2026-11-26 09:18:55,image,50.0,5000.0,56.0,45.0,3.0,23.0,Device/Edge,0.5047,0.5047,0.4953,Cloud,Fallback applied: Device/Edge resource limit exceeded
+2026-11-26 09:21:47,image,50.0,3000.0,56.0,45.0,28.0,42.0,Device/Edge,0.5047,0.5047,0.4953,Device/Edge,ML prediction accepted
+2026-11-26 09:24:36,image,50.0,5000.0,56.0,45.0,28.0,42.0,Device/Edge,0.5047,0.5047,0.4953,Cloud,Fallback applied: Device/Edge resource limit exceeded
+2026-11-26 09:26:03,image,95.0,20000.0,56.0,45.0,28.0,42.0,Cloud,0.5013,0.4987,0.5013,Rejected / Queued,Both simulated destinations exceeded resource limits
